@@ -1,0 +1,198 @@
+=== Reporte de monitoreo: 2026-05-13 06:55:23 ===
+--- Recursos del sistema ---
+               total        used        free      shared  buff/cache   available
+Mem:           6.6Gi       1.8Gi       4.4Gi       9.4Mi       712Mi       4.8Gi
+Swap:          1.7Gi          0B       1.7Gi
+Carga del sistema: 0.11 0.11 0.12 1/292 276
+--- Espacio en disco ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        30G  9.2G   19G  33% /datos
+--- Usuarios activos ---
+--- Top 5 procesos por memoria ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  15452  9076 ?        Ss   06:31   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root         279  0.0  0.0   8096  4252 pts/0    R+   06:55   0:00 ps aux --sort=-%mem
+root           7  0.0  0.0   4196  3428 pts/0    Ss   06:33   0:00 bash
+root          53  0.0  0.0 152164  3084 ?        Ssl  06:38   0:00 rsyslogd
+root         273  0.0  0.0   3932  2912 pts/0    S+   06:55   0:00 bash /scripts/monitoreo.sh
+--- Uso por usuario en /mnt/disco_extra ---
+4.0K	/mnt/disco_extra/compartido/
+5.1M	/mnt/disco_extra/dev1/
+3.1M	/mnt/disco_extra/invitado1/
+==========================================
+=== Reporte de monitoreo: 2026-05-13 06:56:32 ===
+--- Recursos del sistema ---
+               total        used        free      shared  buff/cache   available
+Mem:           6.6Gi       1.8Gi       4.4Gi       9.4Mi       712Mi       4.8Gi
+Swap:          1.7Gi          0B       1.7Gi
+Carga del sistema: 0.03 0.09 0.10 1/293 286
+--- Espacio en disco ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        30G  9.2G   19G  33% /datos
+--- Usuarios activos ---
+--- Top 5 procesos por memoria ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  15452  9076 ?        Ss   06:31   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root         289  0.0  0.0   8096  4296 pts/0    R+   06:56   0:00 ps aux --sort=-%mem
+root           7  0.0  0.0   4196  3428 pts/0    Ss   06:33   0:00 bash
+root          53  0.0  0.0 152164  3084 ?        Ssl  06:38   0:00 rsyslogd
+root         283  0.0  0.0   3932  2984 pts/0    S+   06:56   0:00 /bin/bash ./scripts/monitoreo.sh
+--- Uso por usuario en /mnt/disco_extra ---
+4.0K	/mnt/disco_extra/compartido/
+5.1M	/mnt/disco_extra/dev1/
+3.1M	/mnt/disco_extra/invitado1/
+==========================================
+=== Reporte de monitoreo: 2026-05-13 06:56:50 ===
+--- Recursos del sistema ---
+               total        used        free      shared  buff/cache   available
+Mem:           6.6Gi       1.8Gi       4.4Gi       9.4Mi       712Mi       4.8Gi
+Swap:          1.7Gi          0B       1.7Gi
+Carga del sistema: 0.02 0.08 0.10 1/288 297
+--- Espacio en disco ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        30G  9.2G   19G  33% /datos
+--- Usuarios activos ---
+--- Top 5 procesos por memoria ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  15452  9076 ?        Ss   06:31   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root         300  0.0  0.0   8096  4276 pts/0    R+   06:56   0:00 ps aux --sort=-%mem
+root           7  0.0  0.0   4196  3428 pts/0    Ss   06:33   0:00 bash
+root          53  0.0  0.0 152164  3084 ?        Ssl  06:38   0:00 rsyslogd
+root         294  0.0  0.0   3932  2956 pts/0    S+   06:56   0:00 /bin/bash ./scripts/monitoreo.sh
+--- Uso por usuario en /mnt/disco_extra ---
+4.0K	/mnt/disco_extra/compartido/
+5.1M	/mnt/disco_extra/dev1/
+3.1M	/mnt/disco_extra/invitado1/
+==========================================
+=== Reporte de monitoreo: 2026-05-13 06:58:51 ===
+--- Recursos del sistema ---
+               total        used        free      shared  buff/cache   available
+Mem:           6.6Gi       1.8Gi       4.4Gi       9.4Mi       712Mi       4.8Gi
+Swap:          1.7Gi          0B       1.7Gi
+Carga del sistema: 0.06 0.09 0.09 1/285 329
+--- Espacio en disco ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        30G  9.2G   19G  33% /datos
+--- Usuarios activos ---
+--- Top 5 procesos por memoria ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  15452  9076 ?        Ss   06:31   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root         332  0.0  0.0   8096  4304 pts/0    R+   06:58   0:00 ps aux --sort=-%mem
+root           7  0.0  0.0   4196  3448 pts/0    Ss   06:33   0:00 bash
+root          53  0.0  0.0 152164  3084 ?        Ssl  06:38   0:00 rsyslogd
+root         326  0.0  0.0   3932  2892 pts/0    S+   06:58   0:00 /bin/bash ./monitoreo.sh
+--- Uso por usuario en /mnt/disco_extra ---
+4.0K	/mnt/disco_extra/compartido/
+5.1M	/mnt/disco_extra/dev1/
+3.1M	/mnt/disco_extra/invitado1/
+==========================================
+=== Reporte de monitoreo: 2026-05-13 06:59:27 ===
+--- Recursos del sistema ---
+               total        used        free      shared  buff/cache   available
+Mem:           6.6Gi       1.8Gi       4.4Gi       9.4Mi       712Mi       4.8Gi
+Swap:          1.7Gi          0B       1.7Gi
+Carga del sistema: 0.03 0.08 0.09 1/289 339
+--- Espacio en disco ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        30G  9.2G   19G  33% /datos
+--- Usuarios activos ---
+--- Top 5 procesos por memoria ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  15452  9076 ?        Ss   06:31   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root         342  0.0  0.0   8096  4356 pts/0    R+   06:59   0:00 ps aux --sort=-%mem
+root           7  0.0  0.0   4196  3448 pts/0    Ss   06:33   0:00 bash
+root          53  0.0  0.0 152164  3084 ?        Ssl  06:38   0:00 rsyslogd
+root         336  0.0  0.0   3932  3064 pts/0    S+   06:59   0:00 bash /scripts/monitoreo.sh
+--- Uso por usuario en /mnt/disco_extra ---
+4.0K	/mnt/disco_extra/compartido/
+5.1M	/mnt/disco_extra/dev1/
+3.1M	/mnt/disco_extra/invitado1/
+==========================================
+=== Reporte de monitoreo: 2026-05-13 07:00:01 ===
+--- Recursos del sistema ---
+               total        used        free      shared  buff/cache   available
+Mem:           6.6Gi       1.8Gi       4.4Gi       9.4Mi       712Mi       4.8Gi
+Swap:          1.7Gi          0B       1.7Gi
+Carga del sistema: 0.02 0.07 0.08 3/293 375
+--- Espacio en disco ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        30G  9.2G   19G  33% /datos
+--- Usuarios activos ---
+--- Top 5 procesos por memoria ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  15452  9076 ?        Ss   06:31   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root         378  0.0  0.0   8096  4236 ?        R    07:00   0:00 ps aux --sort=-%mem
+root           7  0.0  0.0   4196  3448 pts/0    Ss+  06:33   0:00 bash
+root         367  0.0  0.0   5992  3156 ?        S    07:00   0:00 /usr/sbin/CRON
+root          53  0.0  0.0 152164  3084 ?        Ssl  06:38   0:00 rsyslogd
+--- Uso por usuario en /mnt/disco_extra ---
+4.0K	/mnt/disco_extra/compartido/
+5.1M	/mnt/disco_extra/dev1/
+3.1M	/mnt/disco_extra/invitado1/
+==========================================
+=== Reporte de monitoreo: 2026-05-13 07:00:01 ===
+--- Recursos del sistema ---
+               total        used        free      shared  buff/cache   available
+Mem:           6.6Gi       1.8Gi       4.4Gi       9.4Mi       712Mi       4.8Gi
+Swap:          1.7Gi          0B       1.7Gi
+Carga del sistema: 0.02 0.07 0.08 2/294 385
+--- Espacio en disco ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        30G  9.2G   19G  33% /datos
+--- Usuarios activos ---
+--- Top 5 procesos por memoria ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  15452  9076 ?        Ss   06:31   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root         388  0.0  0.0   8096  4204 pts/0    R+   07:00   0:00 ps aux --sort=-%mem
+root           7  0.0  0.0   4196  3448 pts/0    Ss   06:33   0:00 bash
+root         382  0.0  0.0   3932  3104 pts/0    S+   07:00   0:00 bash /scripts/monitoreo.sh
+root          53  0.0  0.0 152164  3084 ?        Ssl  06:38   0:00 rsyslogd
+--- Uso por usuario en /mnt/disco_extra ---
+4.0K	/mnt/disco_extra/compartido/
+5.1M	/mnt/disco_extra/dev1/
+3.1M	/mnt/disco_extra/invitado1/
+==========================================
+=== Reporte de monitoreo: 2026-05-13 07:01:08 ===
+--- Recursos del sistema ---
+               total        used        free      shared  buff/cache   available
+Mem:           6.6Gi       1.8Gi       4.4Gi       9.3Mi       713Mi       4.8Gi
+Swap:          1.7Gi          0B       1.7Gi
+Carga del sistema: 0.08 0.07 0.08 1/296 417
+--- Espacio en disco ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        30G  9.2G   19G  33% /datos
+--- Usuarios activos ---
+--- Top 5 procesos por memoria ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  15452  9076 ?        Ss   06:31   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root         420  0.0  0.0   8096  4308 pts/0    R+   07:01   0:00 ps aux --sort=-%mem
+root           7  0.0  0.0   4196  3448 pts/0    Ss   06:33   0:00 bash
+root          53  0.0  0.0 152164  3084 ?        Ssl  06:38   0:00 rsyslogd
+root         414 22.2  0.0   3932  2916 pts/0    S+   07:01   0:00 bash /scripts/monitoreo.sh
+--- Uso por usuario en /mnt/disco_extra ---
+4.0K	/mnt/disco_extra/compartido/
+5.1M	/mnt/disco_extra/dev1/
+3.1M	/mnt/disco_extra/invitado1/
+==========================================
+=== Reporte de monitoreo: 2026-05-13 08:00:01 ===
+--- Recursos del sistema ---
+               total        used        free      shared  buff/cache   available
+Mem:           6.6Gi       1.9Gi       3.6Gi       9.4Mi       1.4Gi       4.8Gi
+Swap:          1.7Gi          0B       1.7Gi
+Carga del sistema: 0.37 0.16 0.17 2/279 807
+--- Espacio en disco ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        30G  9.3G   19G  34% /datos
+--- Usuarios activos ---
+--- Top 5 procesos por memoria ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  15452  9076 ?        Ss   06:31   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root         810  0.0  0.0   8096  4324 ?        R    08:00   0:00 ps aux --sort=-%mem
+root         797  0.0  0.0   5992  3196 ?        S    08:00   0:00 /usr/sbin/CRON
+root          53  0.0  0.0 152164  3092 ?        Ssl  06:38   0:00 rsyslogd
+root         803  0.0  0.0   3932  2936 ?        S    08:00   0:00 /bin/bash /scripts/monitoreo.sh
+--- Uso por usuario en /mnt/disco_extra ---
+4.0K	/mnt/disco_extra/compartido/
+5.1M	/mnt/disco_extra/dev1/
+3.1M	/mnt/disco_extra/invitado1/
+==========================================

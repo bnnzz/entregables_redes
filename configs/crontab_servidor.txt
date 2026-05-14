@@ -1,0 +1,8 @@
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
+*/5 * * * * logger -p local0.info "Heartbeat del sistema: $(hostname) activo"
+0 2 * * * /scripts/respaldo.sh >> /var/log/proyecto/respaldo.log 2>&1
+0 3 * * * /scripts/respaldo_remoto.sh
+0 3 * * 0 find /var/log/proyecto -name "*.log" -mtime +30 -delete
+0 * * * * /scripts/monitoreo.sh >> /var/log/proyecto/monitoreo.log 2>&1
+0 8 * * * df -h >> /var/log/proyecto/disco.log

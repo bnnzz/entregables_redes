@@ -1,0 +1,62 @@
+=== Respaldo remoto: Wed May 13 07:44:40 UTC 2026 ===
+/scripts/respaldo_remoto.sh: line 14: rsync: command not found
+ERROR en respaldo remoto
+=== Fin respaldo remoto: Wed May 13 07:44:40 UTC 2026 ===
+ Respaldo remoto: Wed May 13 07:46:23 UTC 2026 
+/scripts/respaldo_remoto.sh: line 11: rsync: command not found
+ERROR en respaldo remoto
+ Fin respaldo remoto: Wed May 13 07:46:23 UTC 2026
+ Respaldo remoto: Wed May 13 07:48:16 UTC 2026 
+bash: line 1: rsync: command not found
+rsync: connection unexpectedly closed (0 bytes received so far) [sender]
+rsync error: error in rsync protocol data stream (code 12) at io.c(232) [sender=3.2.7]
+ERROR en respaldo remoto
+ Fin respaldo remoto: Wed May 13 07:48:17 UTC 2026
+ Respaldo remoto: Wed May 13 07:48:28 UTC 2026 
+bash: line 1: rsync: command not found
+rsync: connection unexpectedly closed (0 bytes received so far) [sender]
+rsync error: error in rsync protocol data stream (code 12) at io.c(232) [sender=3.2.7]
+ERROR en respaldo remoto
+ Fin respaldo remoto: Wed May 13 07:48:28 UTC 2026
+ Respaldo remoto: Wed May 13 07:49:15 UTC 2026 
+bash: line 1: rsync: command not found
+rsync: connection unexpectedly closed (0 bytes received so far) [sender]
+rsync error: error in rsync protocol data stream (code 12) at io.c(232) [sender=3.2.7]
+ERROR en respaldo remoto
+ Fin respaldo remoto: Wed May 13 07:49:15 UTC 2026
+ Respaldo remoto: Wed May 13 07:52:58 UTC 2026 
+bash: line 1: rsync: command not found
+rsync: connection unexpectedly closed (0 bytes received so far) [sender]
+rsync error: error in rsync protocol data stream (code 12) at io.c(232) [sender=3.2.7]
+ERROR en respaldo remoto
+ Fin respaldo remoto: Wed May 13 07:52:59 UTC 2026
+ Respaldo remoto: Wed May 13 07:54:04 UTC 2026 
+sending incremental file list
+./
+politica_cuotas.txt
+administradores/
+desarrolladores/
+invitados/
+logs/
+logs/sistema.log
+proyectos/
+proyectos/proyecto1.txt
+
+sent 851 bytes  received 100 bytes  1,902.00 bytes/sec
+total size is 498  speedup is 0.52
+Respaldo remoto exitoso
+ Fin respaldo remoto: Wed May 13 07:54:04 UTC 2026
+ Respaldo remoto: Wed May 13 07:54:23 UTC 2026 
+sending incremental file list
+
+sent 376 bytes  received 17 bytes  786.00 bytes/sec
+total size is 498  speedup is 1.27
+Respaldo remoto exitoso
+ Fin respaldo remoto: Wed May 13 07:54:23 UTC 2026
+ Respaldo remoto: Wed May 13 07:55:30 UTC 2026 
+sending incremental file list
+
+sent 376 bytes  received 17 bytes  786.00 bytes/sec
+total size is 498  speedup is 1.27
+Respaldo remoto exitoso
+ Fin respaldo remoto: Wed May 13 07:55:30 UTC 2026

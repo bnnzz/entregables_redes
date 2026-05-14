@@ -1,0 +1,12 @@
+FROM debian:12
+RUN apt-get update && apt-get install -y \
+    openssh-server sudo vim curl net-tools \
+    iproute2 iputils-ping cron rsyslog \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN mkdir /var/run/sshd
+RUN echo 'PermitRootLogin yes' >> /etc/ssh/sshd_config
+RUN echo 'root:toor' | chpasswd
+
+EXPOSE 22
+CMD ["/usr/sbin/sshd", "-D"]
